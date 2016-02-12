@@ -7,7 +7,8 @@ We are using this space to document our efforts to help prevent us from reinvent
 * How to obtain posters 
 * How to update the website 
 * Making reservations 
-
+* Working with submodules 
+* Drafting announcements 
 
 
 
