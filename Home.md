@@ -6,6 +6,6 @@ We are using this space to document our efforts to help prevent us from reinvent
 * Where to hang posters 
 * How to obtain posters 
 * How to update the website 
-* 
+
 
 
