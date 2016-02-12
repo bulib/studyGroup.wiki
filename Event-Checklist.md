@@ -1,6 +1,5 @@
-#Event Checklist 
-
-Follow this checklist for hosting events. Items are not necessarily in order. 
+### Follow this checklist for hosting events. 
+(Items are not necessarily in order)
 
 - [ ] Determine the topic 
 - [ ] Add an [issue](https://github.com/bulib/studyGroup/issues) to the repo 
