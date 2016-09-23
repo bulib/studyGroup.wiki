@@ -1,0 +1,7 @@
+- [Unix Workshop, June 2, 2016](https://public.etherpad-mozilla.org/p/BU-Unix)
+- [R Workshop 1, June 9, 2016 ](https://public.etherpad-mozilla.org/p/BU-R1)
+- [R Workshop 2, June 16, 2016](https://public.etherpad-mozilla.org/p/BU-R2)
+- [Version Control Workshop, June 23, 2016](https://public.etherpad-mozilla.org/p/BU-Version-Control)
+- [LaTeX, July 28, 2016](https://public.etherpad-mozilla.org/p/BU-LaTeX)
+- [Open Science Lightning Talks, Sept. 21, 2016](https://public.etherpad-mozilla.org/p/BU-Open-Science-Lightning-Talks)
+- [Pandoc, Sept. 28, 2016](https://public.etherpad-mozilla.org/p/BU-Pandoc)
